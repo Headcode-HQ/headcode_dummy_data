@@ -1,0 +1,102 @@
+[
+  {
+    "key": "db cargo uk",
+    "name": "DB Cargo UK",
+    "isUserAdded": false
+  },
+  {
+    "key": "freightliner",
+    "name": "Freightliner",
+    "isUserAdded": false
+  },
+  {
+    "key": "gb railfreight",
+    "name": "GB Railfreight",
+    "isUserAdded": false
+  },
+  {
+    "key": "direct rail services",
+    "name": "Direct Rail Services",
+    "isUserAdded": false
+  },
+  {
+    "key": "colas rail",
+    "name": "Colas Rail",
+    "isUserAdded": false
+  },
+  {
+    "key": "west coast railways",
+    "name": "West Coast Railways",
+    "isUserAdded": false
+  },
+  {
+    "key": "network rail",
+    "name": "Network Rail",
+    "isUserAdded": false
+  },
+  {
+    "key": "lner",
+    "name": "LNER",
+    "isUserAdded": false
+  },
+  {
+    "key": "crosscountry",
+    "name": "CrossCountry",
+    "isUserAdded": false
+  },
+  {
+    "key": "avanti west coast",
+    "name": "Avanti West Coast",
+    "isUserAdded": false
+  },
+  {
+    "key": "northern",
+    "name": "Northern",
+    "isUserAdded": false
+  },
+  {
+    "key": "scotrail",
+    "name": "ScotRail",
+    "isUserAdded": false
+  },
+  {
+    "key": "transpennine express",
+    "name": "TransPennine Express",
+    "isUserAdded": false
+  },
+  {
+    "key": "great western railway",
+    "name": "Great Western Railway",
+    "isUserAdded": false
+  },
+  {
+    "key": "east midlands railway",
+    "name": "East Midlands Railway",
+    "isUserAdded": false
+  },
+  {
+    "key": "chiltern railways",
+    "name": "Chiltern Railways",
+    "isUserAdded": false
+  },
+  {
+    "key": "caledonian sleeper",
+    "name": "Caledonian Sleeper",
+    "isUserAdded": false
+  },
+  {
+    "key": "rail operations group",
+    "name": "Rail Operations Group",
+    "isUserAdded": true
+  },
+  {
+    "key": "vintage trains",
+    "name": "Vintage Trains",
+    "isUserAdded": true
+  },
+  {
+    "key": "hanson & hall railtour",
+    "name": "Hanson & Hall Railtour",
+    "isUserAdded": true
+  }
+]

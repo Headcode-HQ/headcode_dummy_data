@@ -1,0 +1,21 @@
+key,name,isUserAdded
+db cargo uk,DB Cargo UK,false
+freightliner,Freightliner,false
+gb railfreight,GB Railfreight,false
+direct rail services,Direct Rail Services,false
+colas rail,Colas Rail,false
+west coast railways,West Coast Railways,false
+network rail,Network Rail,false
+lner,LNER,false
+crosscountry,CrossCountry,false
+avanti west coast,Avanti West Coast,false
+northern,Northern,false
+scotrail,ScotRail,false
+transpennine express,TransPennine Express,false
+great western railway,Great Western Railway,false
+east midlands railway,East Midlands Railway,false
+chiltern railways,Chiltern Railways,false
+caledonian sleeper,Caledonian Sleeper,false
+rail operations group,Rail Operations Group,true
+vintage trains,Vintage Trains,true
+hanson & hall railtour,Hanson & Hall Railtour,true

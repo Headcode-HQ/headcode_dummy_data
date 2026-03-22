@@ -1,0 +1,102 @@
+[
+  {
+    "key": "york",
+    "name": "York",
+    "isUserAdded": false
+  },
+  {
+    "key": "doncaster",
+    "name": "Doncaster",
+    "isUserAdded": false
+  },
+  {
+    "key": "peterborough",
+    "name": "Peterborough",
+    "isUserAdded": false
+  },
+  {
+    "key": "crewe",
+    "name": "Crewe",
+    "isUserAdded": false
+  },
+  {
+    "key": "preston",
+    "name": "Preston",
+    "isUserAdded": false
+  },
+  {
+    "key": "carlisle",
+    "name": "Carlisle",
+    "isUserAdded": false
+  },
+  {
+    "key": "leeds",
+    "name": "Leeds",
+    "isUserAdded": false
+  },
+  {
+    "key": "edinburgh waverley",
+    "name": "Edinburgh Waverley",
+    "isUserAdded": false
+  },
+  {
+    "key": "glasgow central",
+    "name": "Glasgow Central",
+    "isUserAdded": false
+  },
+  {
+    "key": "king's cross",
+    "name": "King's Cross",
+    "isUserAdded": false
+  },
+  {
+    "key": "newcastle",
+    "name": "Newcastle",
+    "isUserAdded": false
+  },
+  {
+    "key": "birmingham new street",
+    "name": "Birmingham New Street",
+    "isUserAdded": false
+  },
+  {
+    "key": "derby",
+    "name": "Derby",
+    "isUserAdded": false
+  },
+  {
+    "key": "bristol temple meads",
+    "name": "Bristol Temple Meads",
+    "isUserAdded": false
+  },
+  {
+    "key": "reading",
+    "name": "Reading",
+    "isUserAdded": false
+  },
+  {
+    "key": "leicester",
+    "name": "Leicester",
+    "isUserAdded": false
+  },
+  {
+    "key": "sheffield",
+    "name": "Sheffield",
+    "isUserAdded": false
+  },
+  {
+    "key": "bounds green depot",
+    "name": "Bounds Green Depot",
+    "isUserAdded": true
+  },
+  {
+    "key": "crewe basford hall",
+    "name": "Crewe Basford Hall",
+    "isUserAdded": true
+  },
+  {
+    "key": "millerhill depot",
+    "name": "Millerhill Depot",
+    "isUserAdded": true
+  }
+]

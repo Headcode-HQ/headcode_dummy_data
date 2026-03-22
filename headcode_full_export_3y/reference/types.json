@@ -1,0 +1,34 @@
+[
+  {
+    "key": "steam",
+    "name": "Steam"
+  },
+  {
+    "key": "diesel",
+    "name": "Diesel"
+  },
+  {
+    "key": "electric",
+    "name": "Electric"
+  },
+  {
+    "key": "diesel-electric",
+    "name": "Diesel-Electric"
+  },
+  {
+    "key": "battery-electric",
+    "name": "Battery-Electric"
+  },
+  {
+    "key": "hybrid",
+    "name": "Hybrid"
+  },
+  {
+    "key": "dmu/emu",
+    "name": "DMU/EMU"
+  },
+  {
+    "key": "bi-mode",
+    "name": "Bi-mode"
+  }
+]

@@ -1,0 +1,21 @@
+key,name,isUserAdded
+york,York,false
+doncaster,Doncaster,false
+peterborough,Peterborough,false
+crewe,Crewe,false
+preston,Preston,false
+carlisle,Carlisle,false
+leeds,Leeds,false
+edinburgh waverley,Edinburgh Waverley,false
+glasgow central,Glasgow Central,false
+king's cross,King's Cross,false
+newcastle,Newcastle,false
+birmingham new street,Birmingham New Street,false
+derby,Derby,false
+bristol temple meads,Bristol Temple Meads,false
+reading,Reading,false
+leicester,Leicester,false
+sheffield,Sheffield,false
+bounds green depot,Bounds Green Depot,true
+crewe basford hall,Crewe Basford Hall,true
+millerhill depot,Millerhill Depot,true
