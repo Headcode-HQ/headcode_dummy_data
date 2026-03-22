@@ -1,0 +1,49 @@
+name: Release Dummy Data
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Build release metadata
+        id: meta
+        shell: bash
+        run: |
+          timestamp="$(date -u +'%Y%m%d-%H%M%S')"
+          tag="data-release-${timestamp}-${GITHUB_RUN_NUMBER}"
+          zip_name="headcode-dummy-data-${tag}.zip"
+
+          echo "tag=${tag}" >> "$GITHUB_OUTPUT"
+          echo "zip_name=${zip_name}" >> "$GITHUB_OUTPUT"
+
+      - name: Create data archive
+        shell: bash
+        run: |
+          zip -r "${{ steps.meta.outputs.zip_name }}" headcode_full_export_3y README.md
+
+      - name: Publish GitHub release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.meta.outputs.tag }}
+          name: Headcode Dummy Data ${{ steps.meta.outputs.tag }}
+          files: ${{ steps.meta.outputs.zip_name }}
+          generate_release_notes: true
+          body: |
+            Automated data release for commit `${{ github.sha }}`.
+            Includes `headcode_full_export_3y/` and `README.md`.
